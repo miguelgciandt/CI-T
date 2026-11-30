@@ -1,0 +1,24 @@
+Lucas é um desenvolvedor pleno que aspira a assumir uma posição de sênior dentro de seu time a médio prazo. 
+Recebe bons feedbacks do time sobre ser uma pessoa respeitosa e agradável de se trabalhar.
+Ele conquistou a confiança da sua liderança e do tech lead do cliente, sendo reconhecido por sua capacidade de resolver problemas de média complexidade em produção com extrema agilidade e consistência. Lucas está começando a se conectar em temas mais complexos, embora ainda busque apoio em situações desafiadoras ou que esteja vivenciando pela primeira vez. Seu conhecimento técnico e habilidade de execução têm sido fundamentais para o sucesso dos projetos em que está envolvido.
+Apesar de suas competências técnicas, o feedback do time revela que Lucas atua quase de forma isolada. 
+Sempre que procurado, está pronto para ajudar seus colegas, porém, não tem postura proativa em compartilhar seus conhecimentos. Ele raramente documenta suas decisões e preferências, optando por resolver os problemas de forma autônoma em vez de delegar ou compartilhar conhecimentos com seus pares e desenvolvedores mais novos. 
+Lucas participa dos ritos do time, mas com postura bastante quieta.
+Em relação aos processos internos CI&T Lucas tem a responsabilidade de garantir o correto apontamento de horas e as renovações de acessos ao banco, mas não tem se mostrado proativo, fazendo apenas quando é lembrado por sua liderança.
+O que diz o Tech Lead:
+"Quando deu problema na conciliação de sexta à noite, o Lucas resolveu em 40 minutos. É a primeira pessoa que eu chamo."
+"Minha única preocupação: se o Lucas sai de férias, quem entende o serviço de conciliação? Ninguém mais mexe nele."
+"Ele implementa exatamente o que pedimos. Às vezes eu queria que ele questionasse mais. Teve uma regra que estava errada e ele só implementou."
+
+O que diz o Time:
+Sênior: "Se você pergunta, ele explica super bem. Mas ele não vem até você. Descobri por acaso que ele tinha criado um script que resolvia um problema que eu estava há dois dias tentando resolver."
+Júnior 1: "Eu fico sem graça de perguntar toda hora. Ele parece sempre estar ocupado e focado, parece que vou atrapalhar."
+Júnior 2: "Os PRs dele são ótimos, mas eu não entendo o porquê das decisões. Não tem descrição."
+QA: "Às vezes a correção vai para produção e eu não sei o que foi mudado para testar a regressão."
+
+Participação nos ritos do time:
+Daily: "Ontem segui na task, hoje sigo na task, sem impedimentos." Raramente detalha.
+Refinamento: fica em silêncio na maior parte do tempo. Quando perguntado diretamente, traz pontos técnicos muito relevantes.
+Retro: nas últimas 4 retros, não adicionou nenhum card.
+Planning: estima bem, mas não comenta riscos que depois se confirmam.
+

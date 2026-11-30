@@ -1,0 +1,26 @@
+30 Dias ------------------------------
+
+Estruturar as atualizações da daily: o que foi feito, próximos passos, riscos e necessidade de ajuda.	
+Participar ativamente das retrospectivas e reuniões diárias: compartilhar avanços, pedir ajuda quando necessário e contribuir com sugestões ou feedbacks.
+People
+
+
+Registrar para QA o que mudou e quais cenários testar em cada correção que vá para produção.	
+Operational Model, ESG
+
+
+60 Dias ----------------------------------
+
+Tornar riscos e dependências explícitos durante a planning, junto com a estimativa.
+No refinamento, validar regras e premissas com perguntas sobre objetivo, exceções e alternativas.
+
+Client, People
+
+90 Dias -----------------------------------
+
+Preparar e conduzir uma tech talk ou dojo sobre tema útil ao time, como conciliação, troubleshooting ou uso de IA/FLOW.
+Growth, People
+
+Oferecer feedback construtivo a um colega e pedir feedback sobre a própria evolução.
+People
+
